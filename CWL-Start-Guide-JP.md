@@ -58,7 +58,7 @@ stdout: hello-out.txt
 このファイル hello.cwl を CWL に対応している実行エンジンに入力すると、ツールが実行されます。CWL の標準実装である、cwltool の場合には以下のようになります。
 
 ```console
-$ cwltool helloworld.cwl --message ‘Hello World’
+$ cwltool helloworld.cwl --message 'Hello World'
 ```
 
 以下、実行結果です。
