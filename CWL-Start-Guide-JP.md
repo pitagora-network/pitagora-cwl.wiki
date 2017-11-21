@@ -363,3 +363,7 @@ http://www.commonwl.org/#Software_for_working_with_CWL に、CWL の可視化、
   - https://github.com/common-workflow-language/schema_salad
 - CWL YouTube channel
   - https://www.youtube.com/channel/UCNQreTPvvlM0sdu2dL6Mm3Q
+
+# FAQ はこちら
+
+[FAQ](./FAQ)
