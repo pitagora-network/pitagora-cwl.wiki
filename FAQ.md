@@ -1,6 +1,1 @@
-CWLに関するFAQです。
-
-なにかありましたら、
-こちらからどうぞ
-
-# CWL FAQ 1
+CWLに関するFAQを、順次更新していきます。CWLに対する質問があれば、[こちらのフォーム](https://goo.gl/forms/EpwAp1qzrhfQ9QlD3)からお送りください。
