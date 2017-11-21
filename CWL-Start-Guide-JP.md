@@ -11,7 +11,7 @@ Pitagora Project (http://wiki.pitagora-galaxy.org/) のメンバーである、�
 - 業務や研究でデータ解析ワークフローを使う、もしくは作る人
 - ワークフローを実行するためのソフトウェア (実行エンジン) を設計する人
 
-#### 15分は長いというひとは。
+### 15分は長いという人へ
 
 [64秒での解説がこちらです。](https://www.youtube.com/watch?v=86eY8xs-Vo8)[日本語字幕もあります](https://www.youtube.com/watch?v=86eY8xs-Vo8?cc=1)
 
