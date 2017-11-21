@@ -13,7 +13,7 @@ Pitagora Project (http://wiki.pitagora-galaxy.org/) のメンバーである、�
 
 #### 15分は長いというひとは。
 
-[64秒での解説がこちらです](https://www.youtube.com/watch?v=86eY8xs-Vo8&t=4s)
+[64秒での解説がこちらです。日本語字幕もあります](https://www.youtube.com/watch?v=86eY8xs-Vo8&t=4s)
 
 # CWL とは？
 
