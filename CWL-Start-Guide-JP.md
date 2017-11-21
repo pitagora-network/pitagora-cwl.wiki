@@ -1,7 +1,7 @@
 # このドキュメントは何？
 
 このドキュメントは、Common Workflow Language (以下、CWL) について興味を持っている人に、CWLとはどんなもので、何を目的とした道具であるかを、15分で説明するためのドキュメントです。CWLの仕様の解説や、チュートリアルの提供を目的としたものではありません。
-cwltool grep-and-count.cwl --target_file mock.txt --grep_pattern one
+
 ### 誰が書いているの？
 
 Pitagora Project (http://wiki.pitagora-galaxy.org/) のメンバーである、科学データ解析に携わる研究者と開発者です。このドキュメントについてのご意見ご感想や、CWLについて分からないことがあれば、Google フォーム (https://goo.gl/forms/F5QWDOHFGcniLrhf2) から送ってください。もしくは、 Twitter でハッシュタグ #CommonWLjp を付けて[つぶやいてください](https://twitter.com/intent/tweet?hashtags=CommonWLjp)。
