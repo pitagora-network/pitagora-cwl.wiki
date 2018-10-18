@@ -4,7 +4,7 @@
 
 ### 誰が書いているの？
 
-Pitagora Project (http://wiki.pitagora-galaxy.org/) のメンバーである、科学データ解析に携わる研究者と開発者です。このドキュメントについてのご意見ご感想や、CWLについて分からないことがあれば、Google フォーム (https://goo.gl/forms/F5QWDOHFGcniLrhf2) から送ってください。もしくは、 Twitter でハッシュタグ #CommonWLjp を付けて[つぶやいてください](https://twitter.com/intent/tweet?hashtags=CommonWLjp)。
+[Pitagora Project](http://wiki.pitagora-galaxy.org/) のメンバーである、科学データ解析に携わる研究者と開発者です。このドキュメントについてのご意見ご感想や、CWLについて分からないことがあれば、[Google フォーム](https://goo.gl/forms/F5QWDOHFGcniLrhf2) から送ってください。もしくは、 Twitter でハッシュタグ #CommonWLjp を付けて[つぶやいてください](https://twitter.com/intent/tweet?hashtags=CommonWLjp)。
 
 ### 想定読者
 
