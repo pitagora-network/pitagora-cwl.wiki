@@ -9,12 +9,12 @@
 
 ### 4 December, Tuesday
 
-- 1pm
+- 1pm - 
   - Meeting with DBCLS researchers @ DBCLS Kashiwa Lab (Kashiwa-no-ha campus)
 
 ### 5 December, Wednesday
 
-- 1pm
+- 1pm - 
   - Meeting with NII researchers @ NII (Jimbocho)
 
 ### 6 December, Thursday
@@ -24,5 +24,5 @@
 
 ### 7 December, Friday
 
-- 3pm
+- 3pm - 
   - Meeting with InterCloud CREST researchers @ NII (Jimbocho)
