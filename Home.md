@@ -4,5 +4,5 @@
 
 ## Events
 
-- [BioHackathon CWL Pre-meeting](https://github.com/pitagora-galaxy/cwl/wiki/CWL-meeting-Tokyo-2018)
+- [BioHackathon CWL Pre-meeting](https://github.com/pitagora-galaxy/cwl/wiki/CWL-Meeting-Series-Tokyo-2018)
   - [CWL Workshop Tokyo 2018](https://github.com/pitagora-galaxy/cwl/wiki/CWL-workshop-Tokyo-2018)
