@@ -1,1 +1,7 @@
-Welcome to the cwl wiki!
+## Documents
+
+- [CWL Start Guide (lang: ja_JP)](https://github.com/pitagora-galaxy/cwl/wiki/CWL-Start-Guide-JP)
+
+## Events
+
+- [BioHackathon CWL Pre-meeting](https://github.com/pitagora-galaxy/cwl/wiki/CWL-meeting-Tokyo-2018)
