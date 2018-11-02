@@ -8,7 +8,7 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
 
 ## DateTime
 
-7 December 2018, Thursday 13:00 - 18:00
+6 December 2018, Thursday 13:00 - 18:00
 
 ## Venue
 
