@@ -20,7 +20,7 @@
 ### 6 December, Thursday
 
 - 1pm - 5pm
-  - CWL workshop @ ???
+  - CWL workshop Tokyo 2018 @ ???
 
 ### 7 December, Friday
 
