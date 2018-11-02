@@ -1,6 +1,6 @@
 ## Documents
 
-- [CWL Start Guide (lang: ja_JP)](https://github.com/pitagora-galaxy/cwl/wiki/CWL-Start-Guide-JP)
+- [CWL Start Guide (lang: ja 🇯🇵 )](https://github.com/pitagora-galaxy/cwl/wiki/CWL-Start-Guide-JP)
 
 ## Events
 
