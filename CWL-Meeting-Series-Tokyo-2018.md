@@ -1,3 +1,5 @@
+The events are supported by JST CREST (JPMJCR1501).
+
 ## Schedule
 
 *Location of the meetings and the workshop can be changed*
