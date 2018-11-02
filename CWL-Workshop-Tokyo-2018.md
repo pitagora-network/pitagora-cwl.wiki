@@ -1,6 +1,6 @@
 Half-day workshop to get familiar with Common Workflow Language and related products.
 
-**Date and Program are temporal and can be changed**
+**NOTE: Date and Program are temporal and can be changed**
 
 ## Registration
 
@@ -15,8 +15,6 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
 - TBA
 
 ## Program
-
-*All program can be changed*
 
 - 13:00 -
   - Introduction to Common Workflow Language
