@@ -31,13 +31,13 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
 - 14:00 -
   - Break
 - 14:30 -
-  - Hands-on: CWL and Rabix Composer
+  - **Hands-on:** CWL and Rabix Composer
     - Lecturer: Manabu Ishii (Riken)
     - Lang: ja 🇯🇵 
 - 15:30 -
   - Break
 - 16:00 -
-  - Hands-on: CWL-Proc/CWL-metrics
+  - **Hands-on:** CWL-Prov/CWL-metrics
     - Lecturer: Tazro Ohta (Database Center for Life Science)
     - Lang: ja 🇯🇵 
 - 17:00 -
