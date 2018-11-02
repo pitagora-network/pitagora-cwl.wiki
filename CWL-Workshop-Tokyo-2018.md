@@ -19,26 +19,26 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
 - 13:00 -
   - Introduction to Common Workflow Language
     - Speaker: Michael R. Crusoe (CWL)
-    - Lang: en
+    - Lang: en 🇺🇸 
 - 13:20 -
   - CWLProv: provenance information of data analysis workflow
     - Speaker: Farah Z. Kahn (The University of Melbourne)
-    - Lang: en
+    - Lang: en 🇺🇸 
 - 13:40 -
   - CWL-metrics: CWL workflow runtime metrics analysis
     - Speaker: Tazro Ohta (Database Center for Life Science)
-    - Lang: en
+    - Lang: en 🇺🇸 
 - 14:00 -
   - Break
 - 14:30 -
   - Hands-on: CWL and Rabix Composer
     - Lecturer: Manabu Ishii (Riken)
-    - Lang: ja
+    - Lang: ja 🇯🇵 
 - 15:30 -
   - Break
 - 16:00 -
   - Hands-on: CWL-Proc/CWL-metrics
     - Lecturer: Tazro Ohta (Database Center for Life Science)
-    - Lang: ja
+    - Lang: ja 🇯🇵 
 - 17:00 -
   - Q&A, Free Discussion, and Closing
