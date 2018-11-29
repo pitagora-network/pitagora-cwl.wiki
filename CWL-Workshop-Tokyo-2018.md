@@ -34,6 +34,10 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
   - **Hands-on:** CWL and Rabix Composer
     - Lecturer: [Manabu Ishii](https://github.com/manabuishii) (Riken)
     - Lang: ja 🇯🇵 
+    - Prerequisite: ([How to install](https://docs.google.com/presentation/d/13K6BKQoimiaOIFSnComw8in3HlCxEm820OASP8_jnDI/edit#slide=id.g3478667427_1_7))
+      - Docker
+      - Java
+      - Rabix Composer 1.0.1 rc
 - 15:30 -
   - Break
 - 16:00 -
