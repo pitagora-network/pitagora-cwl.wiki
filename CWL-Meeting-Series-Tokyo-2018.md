@@ -2,8 +2,6 @@ The events are supported by JST CREST (JPMJCR1501).
 
 ## Schedule
 
-*Location of the meetings and the workshop can be changed*
-
 ### 3 December, Monday
 
 - 10am - 7pm
@@ -39,7 +37,7 @@ The events are supported by JST CREST (JPMJCR1501).
 ### 6 December, Thursday
 
 - 1pm - 5pm
-  - [CWL workshop Tokyo 2018](https://github.com/pitagora-galaxy/cwl/wiki/CWL-Workshop-Tokyo-2018) @ ???
+  - [CWL workshop Tokyo 2018](https://github.com/pitagora-galaxy/cwl/wiki/CWL-Workshop-Tokyo-2018) @ Shibuya
   - Participants
     - Michael R. Crusoe
     - Farah Z. Kahn
