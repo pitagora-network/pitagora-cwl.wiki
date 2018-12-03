@@ -4,7 +4,7 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
 
 ## Registration
 
-*In preparation*
+*Already closed*
 
 ## DateTime
 
@@ -12,7 +12,8 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
 
 ## Venue
 
-- TBA
+- Shibuya, Tokyo
+- Participants will get email instruction to get to the venue
 
 ## Program
 
@@ -21,8 +22,8 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
     - Speaker: [Michael R. Crusoe](https://github.com/mr-c) (Common Workflow Language Project)
     - Lang: en 🇺🇸 
 - 13:20 -
-  - CWLProv: provenance information of data analysis workflow
-    - Speaker: [Farah Z. Kahn](https://github.com/FarahZKhan) (The University of Melbourne)
+  - How to develop a workflow engine to run CWL workflows
+    - Speaker: [Tomoya Tanjo](https://github.com/tom-tan) (The National Institute of Informatics)
     - Lang: en 🇺🇸 
 - 13:40 -
   - CWL-metrics: CWL workflow runtime metrics analysis
@@ -41,8 +42,12 @@ Half-day workshop to get familiar with Common Workflow Language and related prod
 - 15:30 -
   - Break
 - 16:00 -
-  - **Hands-on:** CWL-Prov/CWL-metrics
-    - Lecturer: [Tazro Ohta](https://github.com/inutano/) (Database Center for Life Science)
-    - Lang: ja 🇯🇵 
+  - **Live coding:** packaging a tool in CWL
+    - Lecturers:
+      - [Michael R. Crusoe](https://github.com/mr-c)
+      - [Tazro Ohta](https://github.com/inutano/) (Database Center for Life Science)
+    - Lang:
+      - en 🇺🇸
+      - ja 🇯🇵 
 - 17:00 -
   - Q&A, Free Discussion, and Closing
