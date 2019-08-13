@@ -7,7 +7,7 @@ The events are partly supported by JST CREST (JPMJCR1501).
 - InterCloud-CREST CWL week kick-off meeting
   - Desc: Briefing of the meeting series
   - Time: 10:00 - 12:00
-  - Venue: National Institute of Informatics (tentative)
+  - Venue: National Institute of Informatics
   - Participants:
     - Tazro Ohta (DBCLS, Chair)
     - Michael Crusoe (CWL)
