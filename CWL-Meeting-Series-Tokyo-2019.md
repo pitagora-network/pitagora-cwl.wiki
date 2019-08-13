@@ -7,7 +7,7 @@ The events are partly supported by JST CREST (JPMJCR1501).
 - InterCloud-CREST CWL week kick-off meeting
   - Desc: Briefing of the meeting series
   - Time: 10:00 - 12:00
-  - Venue: TBA
+  - Venue: National Institute of Informatics (tentative)
   - Participants:
     - Tazro Ohta (DBCLS, Chair)
     - Michael Crusoe (CWL)
@@ -18,7 +18,7 @@ The events are partly supported by JST CREST (JPMJCR1501).
 - Pitagora-Network APAC Meeting
   - Desc: Collaboration meeting among the APAC communities
   - Time: 10:00 - 18:00
-  - Venue: TBA
+  - Venue: National Institute of Informatics (tentative)
   - Participants:
     - Ryota Yamanaka (Oracle Thailand, Chair)
     - Michael Crusoe(CWL)
