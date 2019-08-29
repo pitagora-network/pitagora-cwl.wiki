@@ -7,11 +7,10 @@ The events are partly supported by JST CREST (JPMJCR1501).
 - InterCloud-CREST CWL week kick-off meeting
   - Desc: Briefing of the meeting series
   - Time: 10:00 - 12:00
-  - Venue: National Institute of Informatics
+  - Venue: Narita Airport
   - Participants:
     - Tazro Ohta (DBCLS, Chair)
     - Michael Crusoe (CWL)
-    - TBA
 
 ### 26-30 August, Monday-Friday
 
@@ -22,8 +21,6 @@ The events are partly supported by JST CREST (JPMJCR1501).
   - Participants:
     - Ryota Yamanaka (Oracle Thailand, Chair)
     - Michael Crusoe(CWL)
-    - Tazro Ohta (DBCLS)
-    - TBA
 
 ### 1-7 September, Sunday-Saturday
 
